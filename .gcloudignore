@@ -1,0 +1,9 @@
+
+chest_xray/
+
+# Ignore other big unnecessary files
+*.csv
+*.zip
+*.tar.gz
+*.ipynb_checkpoints/
+__pycache__/

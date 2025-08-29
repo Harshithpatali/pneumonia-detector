@@ -1,0 +1,18 @@
+# Ignore datasets
+*.csv
+*.xlsx
+*.zip
+*.tar
+*.gz
+*.png
+*.jpg
+*.jpeg
+
+# Ignore model weights
+*.h5
+*.pth
+*.pkl
+
+chest_xray/
+
+pneumonia_cnn.h5

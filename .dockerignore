@@ -1,0 +1,14 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.git
+.gitignore
+*.ipynb
+*.md
+data/
+chest_xray/
+*.csv
+*.zip
